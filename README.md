@@ -2,7 +2,9 @@
 
 An interactive dashboard that turns live weather forecasts into a 7-day heat risk outlook for eight Indian cities, with plain-language advisories.
 
-**Live app:** [(https://india-heatwave-early-warning-375pfgx36xigmphkzwsnaa.streamlit.app/)]
+> **Built with AI assistance (Claude).** I scoped the project, ran and debugged the code, validated it against IMD criteria, and deployed it.
+
+**Live app:** [https://india-heatwave-early-warning-375pfgx36xigmphkzwsnaa.streamlit.app/]
 
 ![Overview, normal conditions](screenshots/overview.png)
 ![Overview with +5 °C scenario](screenshots/scenario.png)
