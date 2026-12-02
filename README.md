@@ -2,6 +2,11 @@
 
 An interactive dashboard that turns live weather forecasts into a 7-day heat risk outlook for eight Indian cities, with plain-language advisories.
 
+**Live app:** [(https://india-heatwave-early-warning-375pfgx36xigmphkzwsnaa.streamlit.app/)]
+
+![Overview, normal conditions](screenshots/overview.png)
+![Overview with +5 °C scenario](screenshots/scenario.png)
+
 ## Why this project
 
 Air temperature alone understates heat danger. Humid heat (Kolkata, Mumbai) feels far worse than the thermometer says, while very dry heat (Delhi, Jaipur) is dangerous at temperatures the heat index underrates. This dashboard combines both signals into one risk level per city per day, so a resident or local official can see at a glance where a warning is needed.
